@@ -47,9 +47,22 @@ let index2 = 2;
 
 Expected Output:
 codePointDifference: 16 // 'C' = 67, 't' = 116, |67 - 116| = 16
-
-
-
+*/
+let inputString3 = "Hi";
+let sumCodePoints = inputString3.charCodeAt(0) + inputString3.charCodeAt(1); // Sum of code points of 'H' and 'i'
+let codePoint1 = 65;
+let codePoint2 = 66;
+let combinedString = String.fromCharCode(codePoint1) + String.fromCharCode(codePoint2); // Combine characters from code points 65 and 66
+let inputString4 = "Cat";
+let index1 = 0;
+let index2 = 2;
+let codePointDifference = Math.abs(inputString4.charCodeAt(index1) - inputString4.charCodeAt(index2)); // Absolute difference between code points of 'C' and 't'  
+console.log({
+  sumCodePoints,
+  combinedString,
+  codePointDifference,
+});
+/*
 Practice Problem #2
 
 Objective
@@ -86,15 +99,17 @@ Assign the result to a variable named swappedString.
 //Starter Code
 // Task 1
 let inputString1 = "Code";
-let firstCodePoint; // Your code here
-let thirdCodePoint; // Your code here
+let firstCodePoint = inputString1.charCodeAt(0); // Get the code point of the first character
+let thirdCodePoint = inputString1.charCodeAt(2); // Get the code point of the third character
 
 // Task 2
-let wordFromCodePoints; // Your code here
+let wordFromCodePoints = String.fromCharCode(72,101,108,108); // Make the word "Hell" from code points
 
 // Task 3
 let inputString2 = "Launch";
-let swappedString; // Your code here
+let firstCharCode = inputString2.charCodeAt(0); // Code point of 'L'
+let lastCharCode = inputString2.charCodeAt(5); // Code point of 'h'
+let swappedString = String.fromCharCode(lastCharCode) + inputString2.slice(1,5) + String.fromCharCode(firstCharCode); // Swap first and last characters
 
 // Log all results
 console.log({
